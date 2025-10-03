@@ -63,7 +63,7 @@ This application intentionally contains structural issues to teach important web
    ```bash
    # Using Git
    git clone <repository-url>
-   cd flask_app_deploy
+   cd flask_web_calculator
    
    # Or download and extract the ZIP file, then navigate to the folder
    ```
@@ -73,7 +73,7 @@ This application intentionally contains structural issues to teach important web
    conda env create -f environment/environment.yml
    ```
    
-   This creates an environment named `flask_app_deploy` with:
+   This creates an environment named `flask_web_calculator` with:
    - Python 3.9
    - Flask 2.3.0+
    - Gunicorn (production WSGI server)
@@ -82,7 +82,7 @@ This application intentionally contains structural issues to teach important web
 
 3. **Activate the environment**:
    ```bash
-   conda activate flask_app_deploy
+   conda activate flask_web_calculator
    ```
 
 ### Running the Application
@@ -91,7 +91,7 @@ This application intentionally contains structural issues to teach important web
 
 1. **Activate the environment** (if not already active):
    ```bash
-   conda activate flask_app_deploy
+   conda activate flask_web_calculator
    ```
 
 2. **Run the Flask application**:
@@ -114,7 +114,7 @@ This application intentionally contains structural issues to teach important web
 ## 📁 Project Structure
 
 ```
-flask_app_deploy/
+flask_web_calculator/
 ├── app.py                    # Main Flask application (needs refactoring)
 ├── README.md                 # This file
 ├── environment/
@@ -302,7 +302,7 @@ def test_division_by_zero(client):
 **Run tests:**
 
 ```bash
-conda activate flask_app_deploy
+conda activate flask_web_calculator
 pytest -v
 ```
 
@@ -315,7 +315,7 @@ pytest -v
 conda env list
 
 # Activate the environment
-conda activate flask_app_deploy
+conda activate flask_web_calculator
 
 # Deactivate current environment
 conda deactivate
@@ -324,7 +324,7 @@ conda deactivate
 conda env update -f environment/environment.yml --prune
 
 # Remove environment completely
-conda env remove -n flask_app_deploy
+conda env remove -n flask_web_calculator
 
 # Export current environment
 conda env export > environment/environment.yml
@@ -334,14 +334,14 @@ conda env export > environment/environment.yml
 
 **Method 1: Using conda (preferred)**
 ```bash
-conda activate flask_app_deploy
+conda activate flask_web_calculator
 conda install package_name
 conda env export > environment/environment.yml
 ```
 
 **Method 2: Using pip**
 ```bash
-conda activate flask_app_deploy
+conda activate flask_web_calculator
 pip install package_name
 # Update requirements.txt
 pip freeze > environment/requirements.txt
@@ -447,7 +447,7 @@ app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'dev-key')
    - Use verbose mode to see errors: `conda env create -f environment/environment.yml -v`
 
 #### 2. Flask app doesn't start
-   - Ensure the conda environment is activated: `conda activate flask_app_deploy`
+   - Ensure the conda environment is activated: `conda activate flask_web_calculator`
    - Check that all dependencies are installed: `conda list`
    - Verify Python version: `python --version` (should be 3.9.x)
    - Check for typos in `app.py`
@@ -460,7 +460,7 @@ app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'dev-key')
 
 #### 4. "ModuleNotFoundError: No module named 'flask'"
    - The conda environment is not activated
-   - Run: `conda activate flask_app_deploy`
+   - Run: `conda activate flask_web_calculator`
    - Verify with: `which python` (should show path to conda environment)
 
 #### 5. Port already in use
@@ -480,7 +480,7 @@ app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'dev-key')
    - Templates must be in a `templates/` directory
    - **Structure should be**:
      ```
-     flask_app_deploy/
+     flask_web_calculator/
      ├── app.py
      └── templates/
          └── calculator.html
@@ -585,8 +585,8 @@ Contributions are welcome! This is an educational project, so improvements that 
 
 1. **Fork the repository**
    ```bash
-   git clone https://github.com/yourusername/flask_app_deploy.git
-   cd flask_app_deploy
+   git clone https://github.com/yourusername/flask_web_calculator.git
+   cd flask_web_calculator
    ```
 
 2. **Create a feature branch**
@@ -601,7 +601,7 @@ Contributions are welcome! This is an educational project, so improvements that 
 
 4. **Run tests**
    ```bash
-   conda activate flask_app_deploy
+   conda activate flask_web_calculator
    pytest -v
    ```
 
@@ -664,8 +664,8 @@ SOFTWARE.
 
 ## 📧 Contact & Support
 
-- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/yourusername/flask_app_deploy/issues)
-- **Discussions**: Join conversations in [GitHub Discussions](https://github.com/yourusername/flask_app_deploy/discussions)
+- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/yourusername/flask_web_calculator/issues)
+- **Discussions**: Join conversations in [GitHub Discussions](https://github.com/yourusername/flask_web_calculator/discussions)
 - **Questions**: Tag with `#flask` or `#python` on Stack Overflow
 
 ## 🙏 Acknowledgments

@@ -1,4 +1,4 @@
-name: flask_app_deploy
+name: flask_web_calculator
 channels:
   - defaults
   - conda-forge
